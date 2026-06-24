@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "title": "What is UI?",
+  "xp": 20,
+  "questions": [
+    {
+      "question": "What does UI stand for?",
+      "options": [
+        "User Interface",
+        "User Interaction",
+        "Universal Interface",
+        "User Information"
+      ],
+      "answer": "User Interface"
+    }
+  ]
+}
